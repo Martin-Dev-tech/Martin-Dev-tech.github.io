@@ -1,0 +1,12 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tesla callback</title>
+<body style="font-family:sans-serif;padding:1.5rem"><h2>Tesla-Freigabe</h2>
+<p id="m">...</p><pre id="c" style="font-size:1.4rem;word-break:break-all;white-space:pre-wrap"></pre>
+<button id="b" style="font-size:1.2rem;padding:.6rem 1rem;display:none">Kopieren</button>
+<script>
+// Shows ?code= (or ?error=) only locally in the browser; nothing is sent anywhere.
+var p=new URLSearchParams(location.search),c=p.get("code"),e=p.get("error");
+document.getElementById("m").textContent=c?"Code (einmalig, 'Kopieren' tippen und im Chat einfuegen):":(e?"Fehler: "+e+" "+(p.get("error_description")||""):"Kein Code in der URL.");
+if(c){document.getElementById("c").textContent=c;var b=document.getElementById("b");b.style.display="inline-block";
+b.onclick=function(){navigator.clipboard.writeText(c);b.textContent="Kopiert"}}
+</script></body>
