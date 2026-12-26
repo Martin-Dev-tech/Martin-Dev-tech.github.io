@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Datenschutzerklärung – Die Nebel-Akademie</title>
+  <style>
+    :root {
+      --bg: #0f121d;
+      --card: #171b2b;
+      --border: rgba(212, 175, 55, 0.28);
+      --gold: #d4af37;
+      --gold-soft: #e9d28b;
+      --text: #ece4d2;
+      --muted: #b5ae9e;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px 64px;
+      background: radial-gradient(circle at top, #191f35 0%, var(--bg) 58%);
+      color: var(--text);
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.7;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 36px 28px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    }
+    .kicker {
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 0.78rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 6px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 2rem;
+      color: var(--gold-soft);
+      line-height: 1.2;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 28px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 1.25rem;
+      color: var(--gold-soft);
+    }
+    p, li {
+      font-size: 1.02rem;
+      color: var(--text);
+    }
+    ul {
+      padding-left: 20px;
+    }
+    .highlight {
+      background: rgba(212, 175, 55, 0.08);
+      border-left: 3px solid var(--gold);
+      padding: 14px 18px;
+      border-radius: 0 8px 8px 0;
+      margin: 20px 0;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.9em;
+      color: var(--gold-soft);
+      background: rgba(255, 255, 255, 0.06);
+      padding: 2px 6px;
+      border-radius: 4px;
+    }
+    .placeholder {
+      display: inline-block;
+      padding: 2px 8px;
+      border: 1px dashed var(--gold);
+      border-radius: 4px;
+      color: var(--gold-soft);
+      background: rgba(212, 175, 55, 0.1);
+    }
+    footer {
+      margin-top: 36px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="kicker">Datenschutzerklärung</div>
+    <h1>Die Nebel-Akademie</h1>
+    <div class="meta">
+      Android-App · Paketname: <code>de.martinduer.nebelakademie</code> · Stand: Dezember 2026
+    </div>
+
+    <div class="highlight">
+      <strong>Kurzfassung:</strong> „Die Nebel-Akademie“ ist eine <strong>100 % offline nutzbare App</strong>. Sie erhebt, speichert, analysiert und übermittelt <strong>keinerlei personenbezogene Daten</strong>. Es gibt keine Werbung, kein Tracking, keine Analyse-Tools und keine Serververbindung.
+    </div>
+
+    <h2>1. Verantwortlicher</h2>
+    <p>
+      Martin Jakob Dür<br />
+      E-Mail: <a href="mailto:martinduerde@gmail.com" style="color: var(--gold-soft);">martinduerde@gmail.com</a>
+    </p>
+
+    <h2>2. Keine Datenerhebung und keine Serverübertragung</h2>
+    <p>
+      Bei der Nutzung der App „Die Nebel-Akademie“ werden weder personenbezogene Daten noch Nutzungs-, Diagnose- oder Gerätedaten erhoben oder an uns oder Dritte übermittelt. Insbesondere nutzt die App:
+    </p>
+    <ul>
+      <li>keine Analyse- oder Tracking-Dienste (z. B. Google Analytics, Firebase),</li>
+      <li>keine Werbenetzwerke oder personalisierte Werbung,</li>
+      <li>keine Benutzerkonten, Logins oder Cloud-Synchronisation,</li>
+      <li>keine Drittanbieter-SDKs und keine externen Serverabfragen.</li>
+    </ul>
+
+    <h2>3. Lokale Speicherung von Spielständen</h2>
+    <p>
+      Damit dein Spielfortschritt erhalten bleibt, speichert die App ausschließlich lokal auf deinem Gerät (über den lokalen Speicher der WebView, <code>localStorage</code>):
+    </p>
+    <ul>
+      <li>gelöste Kapitel, geöffnete Tore und eingegebene Rätsel-Notizen,</li>
+      <li>deine persönlichen Einstellungen (Klänge, Atmosphäre, Vibration, Schriftgröße).</li>
+    </ul>
+    <p>
+      Diese Daten verlassen dein Gerät zu keinem Zeitpunkt. Du kannst sie jederzeit direkt in der App unter <strong>Einstellungen → Neu beginnen → Löschen</strong> oder durch das Löschen der App-Daten bzw. Deinstallieren der App vollständig entfernen.
+    </p>
+
+    <h2>4. App-Berechtigungen</h2>
+    <p>
+      Die App fordert <strong>keine Internetberechtigung</strong> (<code>INTERNET</code>) an und kann daher technisch keine Daten ins Internet senden. Die einzige angeforderte Systemberechtigung ist:
+    </p>
+    <ul>
+      <li><code>android.permission.VIBRATE</code> – ausschließlich für optionales, kurzes haptisches Feedback beim Drehen von Rätsel-Elementen und Lösen von Aufgaben (jederzeit in den App-Einstellungen abschaltbar).</li>
+    </ul>
+
+    <h2>5. Vertrieb über den Google Play Store</h2>
+    <p>
+      Wenn du die App über den Google Play Store herunterlädst oder im Rahmen eines Tests installierst, verarbeitet Google Ireland Limited eigenverantwortlich bestimmte Daten (z. B. Google-Konto, Download-Vorgang). Darauf haben wir keinen Einfluss. Es gelten die Datenschutzbestimmungen von Google.
+    </p>
+
+    <h2>6. Deine Rechte nach der DSGVO</h2>
+    <p>
+      Nach der Datenschutz-Grundverordnung (DSGVO) stehen dir grundsätzlich Rechte auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung sowie Beschwerde bei einer Datenschutz-Aufsichtsbehörde zu. Da wir innerhalb der App keinerlei personenbezogene Daten verarbeiten oder speichern, liegen uns keine entsprechenden Daten vor. Bei Fragen kannst du dich jederzeit an die oben genannte Kontaktadresse wenden.
+    </p>
+
+    <footer>
+      © 2026 Martin Jakob Dür · Die Nebel-Akademie (<code>de.martinduer.nebelakademie</code>)
+    </footer>
+  </main>
+</body>
+</html>
