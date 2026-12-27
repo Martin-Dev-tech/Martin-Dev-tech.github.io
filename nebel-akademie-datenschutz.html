@@ -32,6 +32,19 @@
       padding: 36px 28px;
       box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
     }
+    nav {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 22px;
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 0.9rem;
+    }
+    a {
+      color: var(--gold-soft);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
     .kicker {
       font-family: system-ui, -apple-system, sans-serif;
       font-size: 0.78rem;
@@ -86,11 +99,20 @@
       border-top: 1px solid var(--border);
       color: var(--muted);
       font-size: 0.9rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
     }
   </style>
 </head>
 <body>
   <main>
+    <nav aria-label="Rechtliche Navigation">
+      <a href="nebel-akademie-impressum.html">Impressum</a>
+      <strong>Datenschutzerklärung</strong>
+    </nav>
+
     <div class="kicker">Datenschutzerklärung</div>
     <h1>Die Nebel-Akademie</h1>
     <div class="meta">
@@ -98,58 +120,120 @@
     </div>
 
     <div class="highlight">
-      <strong>Kurzfassung:</strong> „Die Nebel-Akademie“ ist eine <strong>100 % offline nutzbare App</strong>. Sie erhebt, speichert, analysiert und übermittelt <strong>keinerlei personenbezogene Daten</strong>. Es gibt keine Werbung, kein Tracking, keine Analyse-Tools und keine Serververbindung.
+      <strong>Kurzfassung:</strong> „Die Nebel-Akademie“ ist eine <strong>100 % offline nutzbare Android-App</strong> ohne Internetberechtigung, ohne Werbung, ohne Tracking, ohne Analyse-SDKs und ohne Nutzerkonto. Spielstände, Einstellungen und eigene Rätsel-Notizen werden ausschließlich lokal auf deinem Gerät gespeichert. Eine Datenverarbeitung durch uns erfolgt nur, wenn du uns aktiv per E-Mail kontaktierst oder am freiwilligen geschlossenen Test teilnimmst; beim Aufruf dieser Webseite verarbeitet der Hosting-Anbieter GitHub technisch erforderliche Server-Logdaten.
     </div>
 
     <h2>1. Verantwortlicher</h2>
     <p>
       Martin Jakob Dür<br />
-      E-Mail: <a href="mailto:martinduerde@gmail.com" style="color: var(--gold-soft);">martinduerde@gmail.com</a>
+      Meisterweg 27a<br />
+      91085 Weisendorf<br />
+      Deutschland<br />
+      E-Mail: <a href="mailto:martinduerde@gmail.com">martinduerde@gmail.com</a>
+    </p>
+    <p>
+      Weitere Angaben findest du im <a href="nebel-akademie-impressum.html">Impressum</a>.
     </p>
 
-    <h2>2. Keine Datenerhebung und keine Serverübertragung</h2>
+    <h2>2. Datenverarbeitung innerhalb der App (Offline-Betrieb)</h2>
     <p>
-      Bei der Nutzung der App „Die Nebel-Akademie“ werden weder personenbezogene Daten noch Nutzungs-, Diagnose- oder Gerätedaten erhoben oder an uns oder Dritte übermittelt. Insbesondere nutzt die App:
+      Die App „Die Nebel-Akademie“ verfügt über <strong>keine Internetberechtigung</strong> (<code>android.permission.INTERNET</code>) und kann technisch keine Daten an eigene oder fremde Server übertragen. Die App verwendet:
     </p>
     <ul>
-      <li>keine Analyse- oder Tracking-Dienste (z. B. Google Analytics, Firebase),</li>
-      <li>keine Werbenetzwerke oder personalisierte Werbung,</li>
-      <li>keine eigenen Benutzerkonten, Logins oder App-seitige Cloud-Synchronisation,</li>
-      <li>keine Drittanbieter-SDKs und keine externen Serverabfragen.</li>
+      <li>keine Analyse-, Telemetrie- oder Tracking-Dienste (z. B. Google Analytics, Firebase),</li>
+      <li>keine Werbenetzwerke, keine Werbe-ID und keine personalisierte Werbung,</li>
+      <li>keine Cookies und keine externen Schriftarten- oder CDN-Abrufe (alle Schriften, Bilder und Klänge sind lokal im App-Paket enthalten),</li>
+      <li>keine Benutzerkonten oder App-seitige Cloud-Synchronisation.</li>
     </ul>
-
-    <h2>3. Lokale Speicherung von Spielständen</h2>
     <p>
-      Damit dein Spielfortschritt erhalten bleibt, speichert die App ausschließlich lokal auf deinem Gerät (über den lokalen Speicher der WebView, <code>localStorage</code>):
+      Die einzige angeforderte Systemberechtigung ist <code>android.permission.VIBRATE</code> für optionales haptisches Feedback (jederzeit in den App-Einstellungen abschaltbar).
+    </p>
+
+    <h2>3. Lokale Speicherung von Spielständen und Notizen (§ 25 Abs. 2 Nr. 2 TDDDG)</h2>
+    <p>
+      Um die Nutzung der App als interaktiver Rätselroman technisch bereitzustellen, speichert die App folgende Daten ausschließlich lokal im App-Speicher deines Geräts (<code>localStorage</code> der WebView):
     </p>
     <ul>
-      <li>gelöste Kapitel, geöffnete Tore und eingegebene Rätsel-Notizen,</li>
-      <li>deine persönlichen Einstellungen (Klänge, Atmosphäre, Vibration, Schriftgröße).</li>
+      <li>Spielfortschritt (gelöste Kapitel, geöffnete Tore, gefundene Fundstücke),</li>
+      <li>von dir selbst eingegebene Rätsel-Antworten und freie Notizen (diese können je nach Eingabe personenbezogene Angaben enthalten, verbleiben jedoch ausschließlich auf deinem Gerät),</li>
+      <li>deine App-Einstellungen (Klänge, Atmosphäre, Vibration, Schriftgröße, Effekte).</li>
     </ul>
     <p>
-      Die App selbst überträgt diese Daten nicht. Ist auf deinem Gerät die Android-Sicherung (Google Auto Backup) aktiviert, kann Android deinen Spielstand automatisch in deinem Google-Konto sichern und nach einer Neuinstallation oder bei einem Gerätewechsel wiederherstellen. Wir haben auf diese Sicherung keinen Zugriff. Du kannst deine lokalen Spielstände jederzeit direkt in der App unter <strong>Einstellungen → Neu beginnen → Löschen</strong> oder über die Android-App-Einstellungen löschen.
+      Diese lokale Speicherung ist für die von dir ausdrücklich gewünschte Spielfunktion unbedingt erforderlich (§ 25 Abs. 2 Nr. 2 TDDDG); ein Einwilligungs- oder Cookie-Banner ist daher nicht erforderlich. Du kannst alle lokal gespeicherten Daten jederzeit direkt in der App unter <strong>Einstellungen → Neu beginnen</strong> oder über die Android-App-Einstellungen („Speicher leeren“) bzw. durch Deinstallation der App vollständig löschen.
     </p>
 
-    <h2>4. App-Berechtigungen</h2>
+    <h2>4. Android Auto Backup und Android System WebView</h2>
+    <ul>
+      <li><strong>Android Auto Backup (<code>android:allowBackup="true"</code>):</strong> Sofern du in den Systemeinstellungen deines Android-Geräts die Google-Sicherung aktiviert hast, kann Android deine lokalen App-Daten (Spielstand, Notizen, Einstellungen) verschlüsselt in deinem eigenen Google-Drive-Konto sichern und bei einer Neuinstallation wiederherstellen (Rechtsgrundlage für die Bereitstellung dieser Komfortfunktion: Art. 6 Abs. 1 lit. b bzw. lit. f DSGVO). Wir haben zu keinem Zeitpunkt Zugriff auf diese Sicherung. Du kannst die Sicherung jederzeit in den Android-Systemeinstellungen deaktivieren.</li>
+      <li><strong>Android System WebView:</strong> Die App stellt ihre Oberfläche über die systemeigene Android System WebView dar. Im App-Manifest ist <code>android.webkit.WebView.MetricsOptOut="true"</code> gesetzt, sodass die App der Übermittlung von WebView-Nutzungsstatistiken an Google widerspricht. Etwaige systemseitige Absturz- oder Diagnosedaten hängen ausschließlich von deinen individuellen Android- und Google-Play-Geräteeinstellungen ab (Google Ireland Limited).</li>
+    </ul>
+
+    <h2>5. Vertrieb über den Google Play Store &amp; Geschlossener Test</h2>
     <p>
-      Die App fordert <strong>keine Internetberechtigung</strong> (<code>INTERNET</code>) an und kann daher technisch keine Daten ins Internet senden. Die einzige angeforderte Systemberechtigung ist:
+      Beim Herunterladen oder Aktualisieren der App über den Google Play Store verarbeitet Google Ireland Limited (Gordon House, Barrow Street, Dublin 4, Irland) eigenverantwortlich Nutzungs-, Konto- und ggf. anonymisierte Absturzdaten gemäß den Datenschutzbestimmungen von Google.
+    </p>
+    <p>
+      Sofern du auf freiwilliger Basis an einem geschlossenen Test über die Google Play Console teilnimmst, wird deine Google-Play-E-Mail-Adresse ausschließlich mit deiner vorherigen Einwilligung (Art. 6 Abs. 1 lit. a DSGVO) zum Zweck der Freischaltung des Testzugangs in der Google Play Console hinterlegt und nach Beendigung des Tests oder auf deinen Widerruf hin wieder entfernt.
+    </p>
+
+    <h2>6. Hosting dieser Website über GitHub Pages</h2>
+    <p>
+      Diese Informationsseiten (Impressum und Datenschutzerklärung) werden über <strong>GitHub Pages</strong> bereitgestellt (GitHub, Inc., 88 Colin P Kelly Jr St, San Francisco, CA 94107, USA – ein Tochterunternehmen der Microsoft Corporation). Beim Aufruf dieser Seiten erfasst GitHub technisch erforderliche Server-Logdaten (insbesondere IP-Adresse, Datum und Uhrzeit des Zugriffs, aufgerufene URL, Browsertyp/User-Agent und Referrer), um die Website auszuliefern und die Sicherheit sowie Stabilität des Betriebs zu gewährleisten.
+    </p>
+    <p>
+      Rechtsgrundlage ist unser berechtigtes Interesse an einer sicheren und zuverlässigen Bereitstellung der gesetzlich erforderlichen Pflichtinformationen (Art. 6 Abs. 1 lit. f DSGVO). Eine Übermittlung in die USA ist dabei möglich; GitHub/Microsoft stützt Drittlandübermittlungen auf das EU-U.S. Data Privacy Framework (DPF) sowie EU-Standardvertragsklauseln (SCC). Weitere Informationen findest du in der Datenschutzerklärung von GitHub (<a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener noreferrer">GitHub Privacy Statement</a>). Diese Website setzt selbst keine Cookies und lädt keine externen Schriften, Skripte oder Tracker nach.
+    </p>
+
+    <h2>7. Kontaktaufnahme per E-Mail (Gmail)</h2>
+    <p>
+      Wenn du uns per E-Mail an <code>martinduerde@gmail.com</code> kontaktierst, verarbeiten wir deine E-Mail-Adresse, den Inhalt deiner Nachricht sowie technische Metadaten ausschließlich zur Bearbeitung und Beantwortung deiner Anfrage. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (soweit deine Anfrage auf ein Nutzungsverhältnis bezogen ist) bzw. Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an der Beantwortung von Anfragen).
+    </p>
+    <p>
+      Für den E-Mail-Empfang und -Versand nutzen wir Gmail (Google Ireland Limited, Dublin, Irland; ggf. Übermittlung an Google LLC, USA, abgesichert über das EU-U.S. Data Privacy Framework / SCC).
+    </p>
+
+    <h2>8. Speicherdauer</h2>
+    <p>
+      Lokale App-Daten verbleiben auf deinem Gerät, bis du sie selbst in der App oder über Android löschst. E-Mail-Anfragen löschen wir, sobald dein Anliegen abschließend geklärt ist und keine gesetzlichen Aufbewahrungspflichten entgegenstehen. Server-Logdaten von GitHub Pages unterliegen den Löschfristen von GitHub.
+    </p>
+
+    <h2>9. Deine Rechte nach der DSGVO</h2>
+    <p>
+      Dir stehen – bei Vorliegen der gesetzlichen Voraussetzungen – folgende Rechte gegenüber dem Verantwortlichen zu:
     </p>
     <ul>
-      <li><code>android.permission.VIBRATE</code> – ausschließlich für optionales, kurzes haptisches Feedback beim Drehen von Rätsel-Elementen und Lösen von Aufgaben (jederzeit in den App-Einstellungen abschaltbar).</li>
+      <li><strong>Auskunft</strong> über die zu deiner Person verarbeiteten Daten (Art. 15 DSGVO),</li>
+      <li><strong>Berichtigung</strong> unrichtiger oder unvollständiger Daten (Art. 16 DSGVO),</li>
+      <li><strong>Löschung</strong> deiner Daten (Art. 17 DSGVO),</li>
+      <li><strong>Einschränkung der Verarbeitung</strong> (Art. 18 DSGVO),</li>
+      <li><strong>Datenübertragbarkeit</strong> in einem strukturierten, gängigen und maschinenlesbaren Format (Art. 20 DSGVO),</li>
+      <li><strong>Widerspruchsrecht (Art. 21 DSGVO):</strong> Soweit eine Verarbeitung auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse) erfolgt, hast du das Recht, aus Gründen, die sich aus deiner besonderen Situation ergeben, jederzeit Widerspruch gegen die Verarbeitung einzulegen,</li>
+      <li><strong>Widerruf einer Einwilligung</strong> mit Wirkung für die Zukunft (Art. 7 Abs. 3 DSGVO).</li>
     </ul>
-
-    <h2>5. Vertrieb über den Google Play Store</h2>
     <p>
-      Wenn du die App über den Google Play Store herunterlädst oder im Rahmen eines Tests installierst, verarbeitet Google Ireland Limited eigenverantwortlich bestimmte Daten (z. B. Google-Konto, Download-Vorgang). Darauf haben wir keinen Einfluss. Es gelten die Datenschutzbestimmungen von Google.
+      Zur Ausübung deiner Rechte genügt eine formlose Nachricht an <a href="mailto:martinduerde@gmail.com">martinduerde@gmail.com</a>.
     </p>
 
-    <h2>6. Deine Rechte nach der DSGVO</h2>
+    <h2>10. Beschwerderecht bei der Aufsichtsbehörde</h2>
     <p>
-      Nach der Datenschutz-Grundverordnung (DSGVO) stehen dir grundsätzlich Rechte auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung sowie Beschwerde bei einer Datenschutz-Aufsichtsbehörde zu. Da wir innerhalb der App keinerlei personenbezogene Daten verarbeiten oder speichern, liegen uns keine entsprechenden Daten vor. Bei Fragen kannst du dich jederzeit an die oben genannte Kontaktadresse wenden.
+      Du hast zudem das Recht, dich bei einer Datenschutz-Aufsichtsbehörde über die Verarbeitung deiner personenbezogenen Daten zu beschweren (Art. 77 DSGVO). Die für unseren Sitz in Bayern zuständige Aufsichtsbehörde ist:
+    </p>
+    <p>
+      <strong>Bayerisches Landesamt für Datenschutzaufsicht (BayLDA)</strong><br />
+      Promenade 18<br />
+      91522 Ansbach<br />
+      Deutschland<br />
+      Website: <a href="https://www.lda.bayern.de" rel="noopener noreferrer">https://www.lda.bayern.de</a>
+    </p>
+
+    <h2>11. Keine automatisierte Entscheidungsfindung / Kein Profiling</h2>
+    <p>
+      Eine automatisierte Entscheidungsfindung einschließlich Profiling gemäß Art. 22 DSGVO findet nicht statt.
     </p>
 
     <footer>
-      © 2026 Martin Jakob Dür · Die Nebel-Akademie (<code>de.martinduer.nebelakademie</code>)
+      <span>Martin Jakob Dür · Die Nebel-Akademie (<code>de.martinduer.nebelakademie</code>)</span>
+      <a href="nebel-akademie-impressum.html">Zum Impressum</a>
     </footer>
   </main>
 </body>
